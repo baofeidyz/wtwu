@@ -1,3 +1,5 @@
+
+
 # WTWU
 
 Watch TV With You
@@ -7,7 +9,7 @@ Watch TV With You
 
 # 使用方法
 
-1. 你需要找一台服务器，把这个代码跑起来
+1. 你需要找一台服务器，把这个代码跑起来（默认监听 8080 端口，context-path 为 /wtwu）
 2. 客户端是需要支持油猴插件的，比如chrome浏览器
 3. 安装我写的脚本，地址是：https://greasyfork.org/zh-CN/scripts/421174-watch-tv-with-you
 4. 修改脚本中`websockerServerUrl`地址
